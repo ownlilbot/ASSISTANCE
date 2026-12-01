@@ -1,13 +1,36 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#5b7cfa">
+<meta name="description" content="Asisten digital yang hadir untuk membantu, menganalisis, dan menemukan solusi dalam setiap tantangan. Powered by XLILNYX OFFICIAL.">
+<meta name="author" content="XLILNYX OFFICIAL">
+<meta name="robots" content="index, follow">
 
 <title>ASSISTANCE SAHABAT KITA</title>
 
+<!-- PRIMARY META -->
+<meta name="title" content="ASSISTANCE SAHABAT KITA">
+
+<!-- OPEN GRAPH / WHATSAPP / FACEBOOK -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="SAHABAT KITA">
+<meta property="og:title" content="ASSISTANCE SAHABAT KITA">
+<meta property="og:description" content="assisten digital yang siap membantu, menganalisis, dan menemukan solusi">
+<meta property="og:url" content="https://sahabatkita.vercel.app/">
+<meta property="og:image" content="https://files.catbox.moe/4950j1.png">
+<meta property="og:image:secure_url" content="https://files.catbox.moe/4950j1.png">
+<meta property="og:image:alt" content="Your Digital AI Assistant">
+
+<!-- TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ASSISTANCE SAHABAT KITA">
+<meta name="twitter:description" content="Your Digital AI Assistant. Powered by XLILNYX OFFICIAL.">
+<meta name="twitter:image" content="https://files.catbox.moe/4950j1.png">
+
+<!-- CONNECTIONS -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -50,7 +73,6 @@ body{
 }
 
 /* BACKGROUND */
-
 .bg{
     position:fixed;
     inset:0;
@@ -94,7 +116,6 @@ body{
 }
 
 /* MAIN CONTAINER */
-
 .container{
     width:100%;
     max-width:430px;
@@ -108,7 +129,6 @@ body{
 }
 
 /* HEADER */
-
 .header{
     display:flex;
     align-items:center;
@@ -140,7 +160,6 @@ body{
 }
 
 /* CHAT BOX */
-
 .chat-box{
     flex:1 1 auto;
     min-height:0;
@@ -163,7 +182,6 @@ body{
 }
 
 /* MESSAGE BUBBLES */
-
 .msg{
     max-width:85%;
     padding:14px 18px;
@@ -201,7 +219,6 @@ body{
 }
 
 /* COPY BUTTON */
-
 .copy-btn{
     position:absolute;
     right:12px;
@@ -230,7 +247,6 @@ body{
 }
 
 /* LOADING */
-
 .loading{
     display:flex;
     gap:6px;
@@ -255,7 +271,6 @@ body{
 }
 
 /* ONLINE STATUS */
-
 .online-status{
     color:#39ff88;
     font-weight:700;
@@ -289,7 +304,6 @@ body{
 }
 
 /* INPUT BAR */
-
 .input-box{
     padding:15px 0 25px;
     display:flex;
@@ -357,30 +371,24 @@ body{
 }
 
 /* DRAGGABLE WHATSAPP */
-
 .whatsapp-float{
     position:fixed;
     right:max(20px,calc((100vw - 430px)/2 + 20px));
     bottom:105px;
     width:54px;
     height:54px;
-
     display:flex;
     align-items:center;
     justify-content:center;
-
     background:linear-gradient(145deg,#25D366,#128C4A);
     color:#fff;
     font-size:27px;
     text-decoration:none;
-
     border-radius:50%;
     border:1px solid rgba(255,255,255,.2);
-
     box-shadow:
         0 5px 20px rgba(37,211,102,.3),
         0 0 18px rgba(37,211,102,.2);
-
     z-index:999;
     cursor:grab;
     touch-action:none;
@@ -394,9 +402,7 @@ body{
     box-shadow:0 8px 28px rgba(37,211,102,.45);
 }
 
-.whatsapp-float:active{
-    cursor:grabbing;
-}
+.whatsapp-float:active{cursor:grabbing;}
 
 .whatsapp-float.dragging{
     animation:none;
@@ -405,14 +411,10 @@ body{
     opacity:.9;
 }
 
-.whatsapp-float i{
-    pointer-events:none;
-}
+.whatsapp-float i{pointer-events:none;}
 
 @keyframes whatsappPulse{
-    0%,100%{
-        box-shadow:0 5px 20px rgba(37,211,102,.3);
-    }
+    0%,100%{box-shadow:0 5px 20px rgba(37,211,102,.3);}
     50%{
         box-shadow:
             0 5px 25px rgba(37,211,102,.45),
@@ -421,7 +423,6 @@ body{
 }
 
 /* CHAT TEXT FORMAT */
-
 .bot>span{
     display:block;
     white-space:pre-wrap;
@@ -436,7 +437,6 @@ body{
 }
 
 /* READY TEXT */
-
 .ready-text{
     display:inline-block;
     background:linear-gradient(90deg,#5b7cfa,#a855f7,#ec4899,#39ff88,#5b7cfa);
@@ -457,7 +457,6 @@ body{
 }
 
 /* PREMIUM WELCOME POPUP */
-
 .welcome-overlay{
     position:fixed;
     inset:0;
@@ -486,16 +485,10 @@ body{
     padding:34px 26px 25px;
     text-align:center;
     overflow:hidden;
-    background:linear-gradient(
-        145deg,
-        rgba(24,32,68,.98),
-        rgba(8,12,30,.99) 75%
-    );
+    background:linear-gradient(145deg,rgba(24,32,68,.98),rgba(8,12,30,.99) 75%);
     border:1px solid rgba(124,147,255,.28);
     border-radius:23px;
-    box-shadow:
-        0 0 35px rgba(91,124,250,.13),
-        0 25px 80px rgba(0,0,0,.65);
+    box-shadow:0 0 35px rgba(91,124,250,.13),0 25px 80px rgba(0,0,0,.65);
     transform:translateY(30px) scale(.95);
     transition:transform .5s cubic-bezier(.2,.8,.2,1);
 }
@@ -511,14 +504,7 @@ body{
     left:-100%;
     width:100%;
     height:2px;
-    background:linear-gradient(
-        90deg,
-        transparent,
-        #5b7cfa,
-        #c084fc,
-        #5b7cfa,
-        transparent
-    );
+    background:linear-gradient(90deg,transparent,#5b7cfa,#c084fc,#5b7cfa,transparent);
     animation:popupLine 4s linear infinite;
 }
 
@@ -567,21 +553,14 @@ body{
     height:52px;
     border:1px solid rgba(255,255,255,.13);
     border-radius:13px;
-    background:linear-gradient(
-        110deg,
-        #5578f5,
-        #7149df,
-        #8250e9
-    );
+    background:linear-gradient(110deg,#5578f5,#7149df,#8250e9);
     color:white;
     font-family:'Poppins',sans-serif;
     font-size:12px;
     font-weight:700;
     letter-spacing:1.2px;
     cursor:pointer;
-    box-shadow:
-        0 8px 25px rgba(91,124,250,.25),
-        inset 0 1px 0 rgba(255,255,255,.2);
+    box-shadow:0 8px 25px rgba(91,124,250,.25),inset 0 1px 0 rgba(255,255,255,.2);
     transition:all .3s ease;
 }
 
@@ -590,9 +569,7 @@ body{
     box-shadow:0 12px 30px rgba(91,124,250,.4);
 }
 
-.welcome-start:active{
-    transform:scale(.97);
-}
+.welcome-start:active{transform:scale(.97);}
 
 .welcome-footer{
     color:#65729e;
@@ -603,9 +580,7 @@ body{
 }
 
 /* MOBILE RESPONSIVE */
-
 @media(max-width:600px){
-
     .bot>span{
         font-family:"Courier New",Courier,monospace;
         font-size:12px;
@@ -658,7 +633,6 @@ body{
 }
 
 /* REDUCE MOTION */
-
 @media(prefers-reduced-motion:reduce){
     .welcome-popup,
     .welcome-overlay,
@@ -686,10 +660,8 @@ body{
 <body>
 
 <!-- PREMIUM WELCOME POPUP -->
-
 <div class="welcome-overlay" id="welcomeOverlay">
     <div class="welcome-popup">
-
         <div class="welcome-title">
             WELCOME TO ASSISTANCE
         </div>
@@ -699,26 +671,23 @@ body{
             MULAI DARI SEBUAH PERTANYAAN, KEMBANGKAN MENJADI SEBUAH KEMUNGKINAN.
         </div>
 
-        <button class="welcome-start" onclick="closeWelcome()">
+        <button class="welcome-start" id="welcomeStart">
             MULAI PERCAKAPAN
         </button>
 
         <div class="welcome-footer">
             POWERED BY XLILNYX OFFICIAL
         </div>
-
     </div>
 </div>
 
 <!-- BACKGROUND -->
-
 <div class="bg">
     <div class="blur blur1"></div>
     <div class="blur blur2"></div>
 </div>
 
 <!-- MAIN WEBSITE -->
-
 <div class="container">
 
     <div class="header">
@@ -730,14 +699,14 @@ body{
     <div class="chat-box" id="chatBox">
 
         <div class="msg bot">
-            <span>
+            <span id="initialInformation">
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
           ALL INFORMATION
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 NAME    : ASSISTANCE SAHABAT KITA
 VERSION : v1.0.0
-STATUS  : <span class="online-status"><span class="online-dot"></span>ONLINE</span>
+STATUS  : ONLINE
 MODE    : AI HELPER
 OWNER   : XLILNYX OFFICIAL
 
@@ -780,14 +749,11 @@ OWNER   : XLILNYX OFFICIAL
     DATABASE ACCESS    : ACTIVE
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-    <span class="ready-text">UNIVERSITAS ISLAM LAMONGAN</span>
+    UNIVERSITAS ISLAM LAMONGAN
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
             </span>
 
-            <button
-                class="copy-btn"
-                onclick="copyText(this.parentElement.querySelector('span').innerText,this)"
-            >
+            <button class="copy-btn" id="initialCopy">
                 <i class="fa-regular fa-copy"></i>
                 Salin
             </button>
@@ -796,32 +762,29 @@ OWNER   : XLILNYX OFFICIAL
     </div>
 
     <!-- INPUT BAR -->
-
     <div class="input-box">
-
         <input
             type="text"
             id="question"
             class="input"
             placeholder="Ketik pesan Anda disini..."
             autocomplete="off"
+            maxlength="4000"
         >
 
         <button
             class="btn"
             id="sendButton"
-            onclick="sendMessage()"
             aria-label="Kirim pesan"
+            type="button"
         >
             <i class="fa-solid fa-paper-plane"></i>
         </button>
-
     </div>
 
 </div>
 
 <!-- FLOATING WHATSAPP CONTACT -->
-
 <a
     href="https://wa.me/62816409758"
     class="whatsapp-float"
@@ -835,308 +798,274 @@ OWNER   : XLILNYX OFFICIAL
 </a>
 
 <script>
+"use strict";
 
 /* GLOBAL ELEMENTS */
-
 const chatBox = document.getElementById("chatBox");
 const welcomeOverlay = document.getElementById("welcomeOverlay");
+const welcomeStart = document.getElementById("welcomeStart");
 const questionInput = document.getElementById("question");
 const sendButton = document.getElementById("sendButton");
 const whatsappButton = document.getElementById("whatsappFloat");
 
 let isSending = false;
+let loadingElement = null;
 
 /* WELCOME POPUP SYSTEM */
-
 function closeWelcome(){
-
     welcomeOverlay.classList.remove("show");
 
     try{
         sessionStorage.setItem("sahabatWelcomeShown","true");
     }catch(error){
-        console.log("Session storage unavailable.");
+        console.warn("Session storage unavailable.");
     }
 
     questionInput.focus();
 }
 
+welcomeStart.addEventListener("click",closeWelcome);
+
 /* SHOW POPUP */
-
 document.addEventListener("DOMContentLoaded",()=>{
-
     let alreadyShown = false;
 
     try{
         alreadyShown =
             sessionStorage.getItem("sahabatWelcomeShown") === "true";
     }catch(error){
-        console.log("Session storage unavailable.");
+        console.warn("Session storage unavailable.");
     }
 
     if(!alreadyShown){
-
         setTimeout(()=>{
             welcomeOverlay.classList.add("show");
         },300);
-
     }
-
 });
 
 /* ADD MESSAGE SYSTEM */
-
 function addMessage(text,sender){
-
     const msg = document.createElement("div");
-
     msg.className = `msg ${sender}`;
 
     if(sender === "bot"){
-
         const textSpan = document.createElement("span");
-
         textSpan.textContent = text;
-
         msg.appendChild(textSpan);
 
         const btn = document.createElement("button");
-
         btn.className = "copy-btn";
-
-        btn.innerHTML =
-            '<i class="fa-regular fa-copy"></i> Salin';
-
-        btn.onclick = ()=>copyText(text,btn);
+        btn.type = "button";
+        btn.innerHTML = '<i class="fa-regular fa-copy"></i> Salin';
+        btn.addEventListener("click",()=>{
+            copyText(text,btn);
+        });
 
         msg.appendChild(btn);
-
     }else{
-
         msg.textContent = text;
-
     }
 
     chatBox.appendChild(msg);
-
     chatBox.scrollTop = chatBox.scrollHeight;
 
     return msg;
 }
 
 /* COPY SYSTEM */
+async function copyText(text,btn){
+    try{
+        if(navigator.clipboard && window.isSecureContext){
+            await navigator.clipboard.writeText(text);
+        }else{
+            fallbackCopyText(text);
+        }
 
-function copyText(text,btn){
-
-    if(navigator.clipboard && window.isSecureContext){
-
-        navigator.clipboard.writeText(text)
-
-        .then(()=>handleCopySuccess(btn))
-
-        .catch(()=>fallbackCopyText(text,btn));
-
-    }else{
-
-        fallbackCopyText(text,btn);
-
+        handleCopySuccess(btn);
+    }catch(error){
+        try{
+            fallbackCopyText(text);
+            handleCopySuccess(btn);
+        }catch(fallbackError){
+            alert("Gagal menyalin teks.");
+        }
     }
-
 }
 
 /* COPY FALLBACK */
-
-function fallbackCopyText(text,btn){
-
+function fallbackCopyText(text){
     const textArea = document.createElement("textarea");
 
     textArea.value = text;
-
     textArea.style.position = "fixed";
     textArea.style.left = "-999999px";
     textArea.style.top = "-999999px";
 
     document.body.appendChild(textArea);
-
     textArea.focus();
     textArea.select();
 
-    try{
+    const successful = document.execCommand("copy");
+    textArea.remove();
 
-        const successful = document.execCommand("copy");
-
-        if(successful){
-
-            handleCopySuccess(btn);
-
-        }else{
-
-            alert("Gagal menyalin teks.");
-
-        }
-
-    }catch(error){
-
-        alert("Browser tidak mendukung salin teks otomatis.");
-
+    if(!successful){
+        throw new Error("Copy failed");
     }
-
-    document.body.removeChild(textArea);
-
 }
 
 /* COPY SUCCESS */
-
 function handleCopySuccess(btn){
-
     const original = btn.innerHTML;
 
-    btn.innerHTML =
-        '<i class="fa-solid fa-check"></i> Tersalin';
+    btn.innerHTML = '<i class="fa-solid fa-check"></i> Tersalin';
 
     setTimeout(()=>{
-
         btn.innerHTML = original;
-
     },2000);
-
 }
 
-/* LOADING SYSTEM */
+/* INITIAL COPY BUTTON */
+document.getElementById("initialCopy").addEventListener("click",()=>{
+    const text = document.getElementById("initialInformation").innerText;
+    copyText(text,document.getElementById("initialCopy"));
+});
 
+/* LOADING SYSTEM */
 function createLoading(){
+    removeLoading();
 
     const loading = document.createElement("div");
-
     loading.className = "msg bot";
     loading.id = "loading";
 
     const dots = document.createElement("div");
-
     dots.className = "loading";
 
     for(let i=0;i<3;i++){
-
         const dot = document.createElement("div");
-
         dot.className = "dot";
-
         dots.appendChild(dot);
-
     }
 
     loading.appendChild(dots);
-
     chatBox.appendChild(loading);
-
     chatBox.scrollTop = chatBox.scrollHeight;
 
+    loadingElement = loading;
     return loading;
 }
 
+function removeLoading(){
+    if(loadingElement){
+        loadingElement.remove();
+        loadingElement = null;
+    }
+
+    const existing = document.getElementById("loading");
+    if(existing){
+        existing.remove();
+    }
+}
+
 /* SEND MESSAGE SYSTEM */
-
 async function sendMessage(){
-
-    if(isSending)return;
+    if(isSending) return;
 
     const text = questionInput.value.trim();
-
-    if(!text)return;
+    if(!text) return;
 
     isSending = true;
-
     sendButton.disabled = true;
 
     addMessage(text,"user");
-
     questionInput.value = "";
 
     createLoading();
 
     try{
+        const messages = [
+            {
+                role:"user",
+                content:text
+            }
+        ];
 
-        const response = await fetch(
+        const apiUrl =
             "https://api.azbry.com/api/ai/claude?q="
             + encodeURIComponent(text)
             + "&messages="
-            + encodeURIComponent(
-                JSON.stringify([
-                    {
-                        role:"user",
-                        content:text
-                    }
-                ])
-            )
-        );
+            + encodeURIComponent(JSON.stringify(messages));
+
+        const controller = new AbortController();
+        const timeout = setTimeout(()=>{
+            controller.abort();
+        },60000);
+
+        let response;
+
+        try{
+            response = await fetch(apiUrl,{
+                method:"GET",
+                signal:controller.signal,
+                headers:{
+                    "Accept":"application/json"
+                }
+            });
+        }finally{
+            clearTimeout(timeout);
+        }
 
         if(!response.ok){
-
             throw new Error("HTTP " + response.status);
-
         }
 
         const data = await response.json();
 
-        console.log(data);
+        console.log("AI response:",data);
 
-        const loadEl = document.getElementById("loading");
-
-        if(loadEl){
-            loadEl.remove();
-        }
+        removeLoading();
 
         let hasil =
-            data.result ||
-            "Claude AI tidak memberikan respon.";
+            data.result ??
+            data.response ??
+            data.message ??
+            "AI tidak memberikan respons.";
 
         if(typeof hasil === "object"){
-
             hasil = JSON.stringify(hasil,null,2);
-
         }
 
         addMessage(String(hasil),"bot");
 
     }catch(error){
+        console.error("AI request error:",error);
 
-        console.log(error);
+        removeLoading();
 
-        const loadEl = document.getElementById("loading");
+        const errorMessage =
+            error.name === "AbortError"
+            ? "Permintaan terlalu lama. Silakan coba kembali."
+            : "Terjadi kesalahan saat mengambil respons AI. Periksa koneksi internet atau coba beberapa saat lagi.";
 
-        if(loadEl){
-            loadEl.remove();
-        }
-
-        addMessage(
-            "Terjadi kesalahan saat mengambil respon AI.",
-            "bot"
-        );
+        addMessage(errorMessage,"bot");
 
     }finally{
-
         isSending = false;
-
         sendButton.disabled = false;
-
         questionInput.focus();
-
     }
-
 }
 
+/* SEND BUTTON */
+sendButton.addEventListener("click",sendMessage);
+
 /* ENTER TO SEND */
-
 questionInput.addEventListener("keydown",(event)=>{
-
     if(event.key === "Enter"){
-
         event.preventDefault();
-
         sendMessage();
-
     }
-
 });
 
 /* =================================
@@ -1156,17 +1085,12 @@ let initialY = 0;
 let activePointerId = null;
 
 /* LIMIT POSITION */
-
 function limitPosition(value,min,max){
-
     return Math.min(Math.max(value,min),Math.max(min,max));
-
 }
 
 /* APPLY POSITION */
-
 function setWhatsappPosition(x,y){
-
     const maxX =
         window.innerWidth - whatsappButton.offsetWidth;
 
@@ -1178,20 +1102,15 @@ function setWhatsappPosition(x,y){
 
     whatsappButton.style.left = safeX + "px";
     whatsappButton.style.top = safeY + "px";
-
     whatsappButton.style.right = "auto";
     whatsappButton.style.bottom = "auto";
 
     return {x:safeX,y:safeY};
-
 }
 
 /* SAVE POSITION */
-
 function saveWhatsappPosition(){
-
     try{
-
         const rect = whatsappButton.getBoundingClientRect();
 
         localStorage.setItem(
@@ -1201,31 +1120,26 @@ function saveWhatsappPosition(){
                 y:rect.top
             })
         );
-
     }catch(error){
-
-        console.log("Unable to save WhatsApp position.");
-
+        console.warn("Unable to save WhatsApp position.");
     }
-
 }
 
 /* RESTORE POSITION */
-
 function restoreWhatsappPosition(){
-
     try{
-
         const saved =
             localStorage.getItem(WHATSAPP_STORAGE_KEY);
 
-        if(!saved)return;
+        if(!saved) return;
 
         const position = JSON.parse(saved);
 
         if(
             typeof position.x !== "number" ||
-            typeof position.y !== "number"
+            typeof position.y !== "number" ||
+            !Number.isFinite(position.x) ||
+            !Number.isFinite(position.y)
         ){
             return;
         }
@@ -1233,17 +1147,12 @@ function restoreWhatsappPosition(){
         setWhatsappPosition(position.x,position.y);
 
     }catch(error){
-
-        console.log("Unable to restore WhatsApp position.");
-
+        console.warn("Unable to restore WhatsApp position.");
     }
-
 }
 
 /* START DRAG */
-
 whatsappButton.addEventListener("pointerdown",(event)=>{
-
     if(event.pointerType === "mouse" && event.button !== 0){
         return;
     }
@@ -1262,7 +1171,6 @@ whatsappButton.addEventListener("pointerdown",(event)=>{
 
     whatsappButton.style.left = initialX + "px";
     whatsappButton.style.top = initialY + "px";
-
     whatsappButton.style.right = "auto";
     whatsappButton.style.bottom = "auto";
 
@@ -1271,15 +1179,12 @@ whatsappButton.addEventListener("pointerdown",(event)=>{
     try{
         whatsappButton.setPointerCapture(event.pointerId);
     }catch(error){
-        console.log("Pointer capture unavailable.");
+        console.warn("Pointer capture unavailable.");
     }
-
 });
 
 /* MOVE BUTTON */
-
 whatsappButton.addEventListener("pointermove",(event)=>{
-
     if(!isDragging || event.pointerId !== activePointerId){
         return;
     }
@@ -1294,20 +1199,17 @@ whatsappButton.addEventListener("pointermove",(event)=>{
         hasMoved = true;
     }
 
-    if(!hasMoved)return;
+    if(!hasMoved) return;
 
     setWhatsappPosition(
         initialX + deltaX,
         initialY + deltaY
     );
-
 });
 
 /* FINISH DRAG */
-
 function finishWhatsappDrag(event){
-
-    if(!isDragging)return;
+    if(!isDragging) return;
 
     if(
         event &&
@@ -1318,74 +1220,49 @@ function finishWhatsappDrag(event){
     }
 
     isDragging = false;
-
     whatsappButton.classList.remove("dragging");
 
     if(hasMoved){
-
         saveWhatsappPosition();
-
         suppressClick = true;
 
-        /*
-         * Mencegah klik setelah drag,
-         * tetapi tetap mengizinkan klik normal.
-         */
         setTimeout(()=>{
             suppressClick = false;
         },350);
-
     }
 
     activePointerId = null;
-
 }
 
 /* POINTER EVENTS */
-
-whatsappButton.addEventListener(
-    "pointerup",
-    finishWhatsappDrag
-);
-
-whatsappButton.addEventListener(
-    "pointercancel",
-    finishWhatsappDrag
-);
+whatsappButton.addEventListener("pointerup",finishWhatsappDrag);
+whatsappButton.addEventListener("pointercancel",finishWhatsappDrag);
 
 /* PREVENT UNWANTED WHATSAPP OPEN */
-
 whatsappButton.addEventListener("click",(event)=>{
-
     if(suppressClick){
-
         event.preventDefault();
         event.stopPropagation();
-
         suppressClick = false;
-
     }
-
 });
 
 /* WINDOW RESIZE */
-
 window.addEventListener("resize",()=>{
-
     const rect = whatsappButton.getBoundingClientRect();
 
-    const position = setWhatsappPosition(
+    setWhatsappPosition(
         rect.left,
         rect.top
     );
 
     saveWhatsappPosition();
-
 });
 
 /* INITIALIZE */
-
 restoreWhatsappPosition();
+
 </script>
+
 </body>
 </html>
